@@ -4,10 +4,10 @@
 | [[Shared Control Properties]]
 | [[Overlay Mode]]
 | [[Title and Bottom Buttons]]
-| Property notes
-* [[How to set colors|Colors Settings]]
-* [[myData]]
-* [[xx|xx]]
-* [[xx|xx]]
-* [[xx|xx]]
-* [[xx|xx]]
+| [[How to set colors|Colors Settings]]
+| [[myData - Configuring Controls]]
+| [[Icons and iconDat]]
+
+
+| [[xx]]
+| [[xx]]
