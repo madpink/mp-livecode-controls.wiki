@@ -10,10 +10,10 @@
 
 [[Title and Bottom Buttons|Title and Bottom Buttons]]
 
-Property notes
-* [[xx|xx]]
-    * [[xx|xx]]
-    * [[xx|xx]]
-* [[xx|xx]]
+|Property notes
+|* [[xx|xx]]
+|    * [[xx|xx]]
+|    * [[xx|xx]]
+|* [[xx|xx]]
 * [[xx|xx]]
 * [[xx|xx]]
