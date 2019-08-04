@@ -1,14 +1,16 @@
 [[Main Page|Home]]
 * [[WTF is QZQ?|QuaZQua]]
-* [[Basic Widget Properties]]
-* [[Shared Control Properties]]
-* [[Overlay Mode]]
-* [[Title and Bottom Buttons]]
-* [[How to set colors|Colors Settings]]
-* [[myData-Configuring Controls|myData]]
-* [[Icons and iconData]]
-* [[appData-Storage and Debugging|appData]]
-* Control Types:
+* **Shared Properties:**
+   * [[Basic Widget Properties]]
+   * [[Control Properties]]
+   * [[Overlay Mode]]
+   * [[Title and Bottom Buttons]]
+   * [[How to set colors|Colors Settings]]
+* **Data Properties:**
+   * [[myData-Configuring Controls|myData]]
+   * [[Icons and iconData]]
+   * [[appData-Storage and Debugging|appData]]
+* **Control Types:**
     * [[Button Bar]]
     * [[Display Box]]
     * [[Form Backdrop]]
