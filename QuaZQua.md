@@ -1,4 +1,4 @@
-QZQ (pronounced "quazqua") is a quick "markup" language I started and we used at university on an old VAX/VMS system. I got into the habit of using it, and tend to keep using it in many of my program and scripts.
+QZQ (pronounced "quazqua") is a quick "markup" system that was started and used at university on an old VAX/VMS system. I got into the habit of using it, and tend to keep using it in many of my program and scripts.
 
 The letters "Q" and "Z" are almost never together, so it was a safe combination to use. It's main purpose in programming and scripts was to setup bookmarks or placeholders to quickly search on (this was all terminal based and we didn't have a Unix system yet). It's usage as I show below was for entering characters that were harder to work with such as returns and tabs. The original QZQ had codes for all characters that required hitting the shift key.
 
