@@ -1,4 +1,6 @@
-The overlay mode is designed to cover the entire card when displayed. The box with the controls is then drawn on top. The overlay section prevents interaction with the rest of the card as long as the control is displayed. For example, a dialog box can be displayed, and requires interaction like hitting an okay button before proceeding. The size and position of the control box and working area are manually set.
+The overlay mode is designed to cover the entire card when displayed. The box with the controls is then drawn on top. The overlay section prevents interaction with the rest of the card until the control is hidden. 
+
+For example, a dialog box can be displayed, and requires interaction like hitting an okay button before proceeding. The size and position of the control box and working area are manually set.
 It will be necessary to size and position the widget to cover the card.
 
 ### overlayMode  "Show as an Overlay"
