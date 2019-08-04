@@ -1,12 +1,17 @@
 The button bar is a group of buttons or a grid of buttons.
 
-buttonBarType (property that determines the style/type)  Default = "Action"
+### buttonBarType (property that determines the style/type)  
+
+Default = "Action"
+
 * Single - this is similar to a group of radio buttons. When a button is pressed a value of true is put in "clicked" and all other buttons will be changed to false.
 * Multiple - this is similar to a group of checkboxes. When a button is pressed, the value of "clicked" is toggled between true and false.
 * Action (default) - when a button is pressed, it will post "actionSelected" with the corresponding key number, the selected button key is also stored in the property buttonActionButton
 * EntryPad (in progress) - a set of buttons with numbers, for example to enter a PIN
 
-buttonBarStyle (property that determines the general appearance of each button)  Default = "Icon Left"
+### buttonBarStyle (property that determines the general appearance of each button)  
+
+Default = "Icon Left"
 
 * Text (default) - displays only text in the button
 * Icon - displays only an icon in the button
