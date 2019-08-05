@@ -28,7 +28,7 @@ This control consists of a label, a value and 2 buttons which increase and decre
 *  "objectcolor" - color of the icons displayed; default = mControlObjectColor
 *  "textsize" - font size for label text; default = mControlTextSize
 *  "textfont" - font for label text; default = mControlTextFont
-*  "valuesize" - font size for the value; default = ?????
-*  "valuefont" - font for the value; default = ?????
+*  "valuesize" - font size for the value; default = controlValueSize
+*  "valuefont" - font for the value; default = controlValueFont
 
  Unless specified above, the value is set to "default"
