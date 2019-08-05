@@ -19,6 +19,8 @@ Default = "Icon Left"
 * Icon Left - displays text with an icon to the left of the text
 * Icon Left - displays text with an icon to the left of the text (and the text is centered in the button)
 
+### myData configuration
+
 The follow are the subkeys that can be individually set for each control:
 * "label" - the text that will be displayed in the button
 * "show" - boolean when false does not shbow the button (but leaves an empty space where it would have been); default = true
