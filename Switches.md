@@ -5,13 +5,16 @@ These controls are true and false indicators that can be used for settings. Muti
   The follow are the subkeys that can be individually set for each control:
 *   "label" - the text that will be displayed in the button
 *   "selected" - boolean that determines of the switch has been selected; default = false
-*   "iconunchecked" - icon that will be used to indicate that clicked is false; default =
-*   "iconchecked" - icon that will be used to indicate that clicked is true; default =
-*   "uncheckedicon" - color of the icon that is displayed when clicked is false; default =
-*   "checkedicon" - color of the icon that is displayed when clicked is true; default =
-*   "value" - an optional value which can be used in LCS handlers; default = the button number
-*   "labelcolor" - color of the label text displayed; default =
-*   "textsize" - font size for label text; default =
-*   "textfont" - font for label text; default =
+*   "iconunchecked" - icon that will be used to indicate that clicked is false; default = controlIconB
+*   "iconchecked" - icon that will be used to indicate that clicked is true; default = controlIconA
+*   "uncheckedicon" - color of the icon that is displayed when clicked is false; default = controlIconColor
+*   "checkedicon" - color of the icon that is displayed when clicked is true; default = controlHiliteColor
+*   "min" - lowest possible value for this control; default =  0
+*   "min" - highest possible value for this control; default =  100
+*   "value" - the current numeric value; default =  50
+*   "step" - the amount incremented or decremented from the value; default =  5
+*   "labelcolor" - color of the label text displayed; default = controlTextColor
+*   "textsize" - font size for label text; default = controlTextSize
+*   "textfont" - font for label text; default = controlTextFont
 
   Unless specified above, the value is set to "default"
