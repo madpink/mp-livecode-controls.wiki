@@ -7,7 +7,7 @@
    * [[Title and Bottom Buttons]]
    * [[How to set colors|Colors Settings]]
 * **Data Properties:**
-   * [[myData-Configuring Controls|myData]]
+   * **[[myData-Configuring Controls|myData]]**
    * [[Icons and iconData]]
    * [[appData-Storage and Debugging|appData]]
 * **Control Types:**
