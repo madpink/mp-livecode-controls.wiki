@@ -1,7 +1,20 @@
 appData is a array which will store data, and is used for testing and debugging while editing the LXB file.
 
 ### Storage (still in progress):
-appData will contain stored control sets, property sets and themes. This will allow a single widget to be used for multiple controls and allow for different color schemes.
+appData can store control sets, property sets and themes. This will allow a single widget to be used for multiple controls and allow for different color schemes. These are activated by the dataCommand property.
+*  mAppData["savedcontrols"] - contains sets of controls
+*  mAppData["savedprops"] - contains sets of properties (including text, but not including colors)
+*  mAppData["savedthemes"] - contains sets of color themes   (STILL UNDER CONSTRUCTION)
+
+
+### dataCommand (property that loads, saves or deletes stored sets)
+When set, the dataCommand property automatically executes commands related to stored sets. The command consists of 3 components separated by colons. The first part is the action being taken: load, save, delete. The second part is what is being acted with: controls, properties, themes (colors). The third part is a name used as a subkey within the mAppData tree. With the exception of name, only the first initial is necessary for the command components. After the load/save/delete is executed, the dataCommand property is set to empty. Here are some examples:
+*  "save:controls:goofla" - saves the current myData array into mAppData["savedcontrols"]["goofla"]
+*  "load:prop:hotstuff" - loads the properties stored in mAppData["savedprops"]["hotstuff"]
+*  "del:theme:lotsofpink" - deletes the subkey mAppData["savedthemes"]["lotsofpink"]
+*  "s:p:goodprops" is the same as "save:properties:goodprops"
+*  "l:c:buttons" is the same as "load:controls:buttons"
+
 
 ### Testing/Debugging:
 When making changes to the widget's extension file, appData can be used to save variable information at different stages in order to find problems.
