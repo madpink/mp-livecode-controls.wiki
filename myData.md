@@ -15,5 +15,14 @@ put "Elegant Coyote" into tData[3]["label"]
 set the myData of widget "My Controls" to tData
 ```
 
-The bare minimum you need is to add the numeric sub key and everything else will be filled in. 
+The bare minimum you need is to add the numeric sub key and everything else will be filled in.
 If a label is not set for a control, it will be set to a random ingredient from my recipe for Jambalya.
+
+Properties can also be set by adding them to an array key "props" like so:
+
+```
+put true into myData["props"]["overlayMode"]
+put 10 into myData["props"]["controlBufferV"]
+put "shadow" into myData["props"]["controlObjectColor"]
+set the myData of widget "My Controls" to tData
+```

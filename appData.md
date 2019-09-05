@@ -2,6 +2,8 @@ appData is a array which will store data, and is used for testing and debugging 
 
 ### Storage (still in progress):
 appData can store control sets, property sets and themes. This will allow a single widget to be used for multiple controls and allow for different color schemes. These are activated by the dataCommand property.
+
+Saved controls are a copy of myData. Saved props are the complete values of all the set properties, even those not used by the current controls. Saved themes are the eight main colors saved as RGBA values. It is possible to save a saved set via Livecode script, however they need to be complete. If using Livecode script, the best practice would be to copy and make changes to an existing saved set.
 *  mAppData["savedcontrols"] - contains sets of controls
 *  mAppData["savedprops"] - contains sets of properties (including text, but not including colors)
 *  mAppData["savedthemes"] - contains sets of color themes   (STILL UNDER CONSTRUCTION)
@@ -30,7 +32,7 @@ To add a subkey and value to appData:
 
 So this will be stored like this:
 
-`appData["bbar_test"]["control1_text_width"]`
+`appData["debug"]["bbar_test"]["control1_text_width"]`
 
 A rectangle can be stored using the rectToFlatLine handler:
 
