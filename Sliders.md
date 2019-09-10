@@ -1,15 +1,15 @@
 Sliders are controls that a user can set a numeric value by dragging a handle or pressing a spot on a line representing the range of values.
 
-###sliderShowValue  "Slider Show Value" 
-* Property that displays or hides the numeric value being set. 
+###displayValue  "Show Value"
+* Property that displays or hides the numeric value being set.
 * Default = true
 
-###sliderShowLabel  "Slider Show Label" 
-* Property that displays or hides the label describing the slider. 
+###displayLabel  "Show Label" 
+* Property that displays or hides the label describing the slider.
 * Default = true
 
-### sliderType (in progress) "Slider Type" 
-* Type selector that can create a color setting system. 
+### sliderType (in progress) "Slider Type"
+* Type selector that can create a color setting system.
 * Default = "Values"
 
 ### myData configuration
@@ -22,7 +22,7 @@ Sliders are controls that a user can set a numeric value by dragging a handle or
 *  "textsize" - font size for label text; default = textsize
 *  "textfont" - font for label text; default = textfont
 *  "textcolor" - color of the label text displayed; default = controlTextColor
-*  "valuesize" - font size for the value; default = 
+*  "valuesize" - font size for the value; default =
 *  "valuefont" - font for the value; default =
 *  "valuecolor" - color of the numeric value displayed; default =
 *  "handlecolor" - color of the handle (the part of the slider that is grabbed and slid); default =
