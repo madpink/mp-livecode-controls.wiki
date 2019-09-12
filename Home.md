@@ -1,6 +1,6 @@
 ## The MadPink Uber-Controls Widget
 
-Visit [mpControls Planning Board](https://madpink.plutio.com/p/uf8vchdszfbwucqtd) to see current plans and progress.
+Visit [this oddly eccentric planning board](https://madpink.plutio.com/p/sgjnnwx7q7etcwpfg) to see current plans and progress.
 
 ### Some quick terminology
 * A "control" is an individual button, switch and other items drawn within the widget.
