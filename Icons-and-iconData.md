@@ -10,31 +10,16 @@ To use the icons provided in Livecode's library, use the following format: "buil
 
 Using iconData:
 
-Icons can be organized in two ways, either by grouping into families or grouping into families and categories. In other words 1 level or 2.
-
 Example of setting two icons using just one level:
 ```
 put tPath1 into tData["myprettyicons"]["exampleone"]
 put tPath2 into tData["myprettyicons"]["exampletwo"]
 set the iconData of widget "Uber-Controls" to tData
 ```
-To use an icon from a family:
-`iconfam1:myprettyicons:exampleone`
 
-Example of setting four icons using two levels:
-```
-put tPath1 into tData["myprettyicons"]["goodones"]["iconone"]
-put tPath2 into tData["myprettyicons"]["goodones"]["icontwo"]
-put tPath3 into tData["myprettyicons"]["evilones"]["iconthree"]
-put tPath4 into tData["myprettyicons"]["evilones"]["iconfour"]
-set the iconData of widget "Uber-Controls" to tData
-```
-To use an icon from family & category:
-`iconfam2:goodones:icontwo`
-
+To use an icon from iconData:
+`icondata:myprettyicons:exampleone`
 
 Using icons from iconData can be used by specifying how many levels and then the family/category information.
-
-
 
 An actual icon path can be specified in a control.
