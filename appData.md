@@ -1,6 +1,6 @@
 appData is a array which will store data, and is used for testing and debugging while editing the LXB file.
 
-### Storage (still in progress):
+### Data Set Storage:
 appData can store control sets, property sets and themes. This will allow a single widget to be used for multiple controls and allow for different color schemes. These are activated by the dataCommand property.
 
 Saved controls are a copy of myData. Saved props are the complete values of all the set properties, even those not used by the current controls. Saved themes are the eight main colors saved as RGBA values. It is possible to save a saved set via Livecode script, however they need to be complete. If using Livecode script, the best practice would be to copy and make changes to an existing saved set.
@@ -16,6 +16,12 @@ When set, the dataCommand property automatically executes commands related to st
 *  "del:theme:lotsofpink" - deletes the subkey mAppData["savedthemes"]["lotsofpink"]
 *  "s:p:goodprops" is the same as "save:properties:goodprops"
 *  "l:c:buttons" is the same as "load:controls:buttons"
+
+The increment command can be used to increase or decrease the value of a numeric up/down, slider or progress bar. In this case the "type" is the number of the control and the final is a number that will be added/subtracted from the value.
+* "increment:2:13" - increases the value of control #2 by 13
+
+The icon command inserts an SVG path into iconData. The type is the icon family, the name will be the name assigned to the icon. A fourth parameter consisting of the SVG path is also included.
+* "icon:buttons:raspberry:<svg  path>"
 
 
 ### Testing/Debugging:
