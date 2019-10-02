@@ -9,7 +9,7 @@
 * **Data Properties:**
    * **[[myData-Configuring Controls|myData]]**
    * [[Icons and iconData]]
-   * [[Other Data|otherdata]]
+   * [[Other Data]]
    * [[appData-Storage and Debugging|appData]]
 * **Control Types:**
     * [[Button Bar]]
