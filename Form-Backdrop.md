@@ -8,4 +8,3 @@ The follow are the subkeys that can be individually set for each control:
 * "textcolor" - color of the text; default = mControlTextColor
 * "textsize" - font size for button text; default = mControlTextSize
 * "textfont" - font for button text; default = mControlTextFont
-* "size" - sets the height of the rectangle around this label, by default they are all "1", as an example making a value of 2 will make a label twice as large as others; default = 1

@@ -12,5 +12,6 @@ Visit [this oddly eccentric planning board](https://madpink.plutio.com/p/sgjnnwx
 * Dialog Box or Text Display
 * Form Backdrop
 * Numeric Up/Down Adjusters
+* Progress Bars
 * Sliders
 * Switches/Checkboxes
