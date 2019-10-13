@@ -1,10 +1,10 @@
 Progress Bars are controls that display values relative to their min and max values.
 
-###displayValue  "Show Value"
+### displayValue  "Show Value"
 * Property that displays or hides the numeric value being tracked.
 * Default = true
 
-###displayLabel  "Show Label"
+### displayLabel  "Show Label"
 * Property that displays or hides the label describing the progress bar.
 * Default = true
 

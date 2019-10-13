@@ -1,10 +1,10 @@
 Sliders are controls that a user can set a numeric value by dragging a handle or pressing a spot on a line representing the range of values.
 
-###displayValue  "Show Value"
+### displayValue  "Show Value"
 * Property that displays or hides the numeric value being set.
 * Default = true
 
-###displayLabel  "Show Label"
+### displayLabel  "Show Label"
 * Property that displays or hides the label describing the slider.
 * Default = true
 
