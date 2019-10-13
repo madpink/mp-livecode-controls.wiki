@@ -4,7 +4,7 @@ Sliders are controls that a user can set a numeric value by dragging a handle or
 * Property that displays or hides the numeric value being set.
 * Default = true
 
-###displayLabel  "Show Label" 
+###displayLabel  "Show Label"
 * Property that displays or hides the label describing the slider.
 * Default = true
 
@@ -19,6 +19,8 @@ Sliders are controls that a user can set a numeric value by dragging a handle or
 *  "min" - lowest possible value for this control; default =  0
 *  "min" - highest possible value for this control; default =  100
 *  "value" - the current numeric value; default =  50
+*  "prefix" - string presented before value; default = " "
+*  "suffix" - string presented after value; default = " "
 *  "textsize" - font size for label text; default = textsize
 *  "textfont" - font for label text; default = textfont
 *  "textcolor" - color of the label text displayed; default = controlTextColor

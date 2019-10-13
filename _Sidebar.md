@@ -16,5 +16,6 @@
     * [[Display Box]]
     * [[Form Backdrop]]
     * [[Numeric Up/Down]]
+    * [[Progress Bars]]
     * [[Sliders]]
     * [[Switches]]
