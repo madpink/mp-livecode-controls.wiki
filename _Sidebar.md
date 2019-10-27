@@ -13,6 +13,7 @@
    * [[appData-Storage and Debugging|appData]]
 * **Control Types:**
     * [[Button Bar]]
+    * [[Button Wheel]]
     * [[Display Box]]
     * [[Form Backdrop]]
     * [[Numeric Up/Down]]
