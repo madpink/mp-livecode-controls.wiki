@@ -4,8 +4,8 @@
    * [[Basic Widget Properties]]
    * [[Control Properties]]
    * [[Overlay Mode]]
-   * [[Title and Bottom Buttons]]
-   * [[How to set colors|Colors Settings]]
+   * [[Title and Confirm Buttons]]
+   * [[How color settings work|Colors Settings]]
 * **Data Properties:**
    * **[[myData-Configuring Controls|myData]]**
    * [[Icons and iconData]]
