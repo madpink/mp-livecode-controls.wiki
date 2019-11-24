@@ -4,10 +4,11 @@ The button wheel is a group of 8 buttons in a circle.
 
 * workingAreaOffsetH - decreases the height of the working area for decreasing the area of the circle
 * workingAreaOffsetW - decreases the width of the working area for decreasing the area of the circle
-* controlBufferV - with fixed spacing, decreases the radius of the buttons
-* controlBufferH - with fixed spacing, adds distance from the edge of the circle to the edge of the buttons
+* controlItemSpacing - decreases the distance of the buttons from the edge of the wheel
+* controlObjectSize - determines the size of the buttons
+* controlValueWidth - when buttonBarStyle is "icon," adjusts the size of the icon within the button
 * mainSquareColor - the paint of the circle
-* showOutputBox - displays another circle in the center of the wheel where the selected icon will be displayed
+* showOutputBox - displays another circle in the center of the wheel where the selected icon will be displayed (still in works)
 
 ### buttonBarType (property that determines the style/type)  
 
