@@ -8,7 +8,6 @@ The button wheel is a group of 8 buttons in a circle.
 * controlObjectSize - determines the size of the buttons
 * controlValueWidth - when buttonBarStyle is "icon," adjusts the size of the icon within the button
 * mainSquareColor - the paint of the circle
-* showOutputBox - displays another circle in the center of the wheel where the selected icon will be displayed (still in works)
 
 ### buttonBarType (property that determines the style/type)  
 
@@ -25,6 +24,18 @@ Default = "Icon Above Text"
 * Text (default) - displays only text in the button
 * Icon - displays only an icon in the button
 * Icon Above Text - the other options left over will display an icon with the text under (all other options in buttonBarStyle will act this way as well)
+
+### showConfirmButtons (still in works)
+* Confirm Buttons Apply to single and action types, and they essentially become the same thing, the selected button appears in the center and pressing posts buttonSelected
+* showConfirmButtons - displays another circle in the center of the wheel where the selected icon will be displayed
+* showTitle - switches center circle to a static confirmation instead of the same icon and text used in the selected button
+* controlIconC - icon to be displayed if a static confirm button is selected
+* button1Text - text to be displayed if a static confirm button is selected
+* confirmButtonTextColor - icon color for confirm button
+* confirmButtonBackColor - background of confirm button
+* titleTextColor - text color for confirm button
+* titleTextFont - font for confirm button
+* titleTextSize - font size for confirm button
 
 ### myData configuration
 
