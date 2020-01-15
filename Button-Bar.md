@@ -31,7 +31,7 @@ The follow are the subkeys that can be individually set for each control:
 * "selectediconcolor" - color of the icon when selected is true (if displayed); default = controlHiliteColor
 * "unselectediconcolor" - color of the button icon when selected is false (if displayed); default = controlObjectColor
 * "selected" - boolean that determines of the button has been selected; default = false
-* "icon" - the icon that will be displayed if applicable, and selected is false; default = controlIconA
+* "unselectedicon" - the icon that will be displayed if applicable, and selected is false; default = controlIconA
 * "selectedicon" - the icon that will be displayed if applicable, and selected is true; default = controlIconB
 * "textsize" - font size for button text; default = textSize
 * "textfont" - font for button text; default = textFont
